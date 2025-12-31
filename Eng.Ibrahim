@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Eng. Ibrahim Mohammed</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background:#0f172a;
+  color:white;
+  text-align:center;
+  padding:40px;
+}
+a {
+  display:block;
+  margin:12px auto;
+  padding:14px;
+  max-width:320px;
+  background:#22c55e;
+  color:#000;
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:bold;
+}
+a:hover { background:#16a34a; }
+</style>
+</head>
+<body>
+
+<h2>Eng. Ibrahim Mohammed 🇵🇸</h2>
+
+<a href="https://wa.me/966530226499">WhatsApp</a>
+<a href="mailto:Ibrahim.mohammed@arabtechco.sa">Email</a>
+<a href="https://www.instagram.com/3d.benzemiyoruz">Instagram</a>
+<a href="https://www.tiktok.com/@3d.benzemiyoruz">TikTok</a>
+<a href="https://www.linkedin.com/in/ibrahim-mohammed-873238376">LinkedIn</a>
+
+</body>
+</html>
